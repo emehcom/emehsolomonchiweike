@@ -18,6 +18,10 @@ npm run build
 npm run preview
 ```
 
+## Deploy to GitHub Pages
+
+The GitHub Actions workflow builds the site and publishes the generated `dist/` directory. In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. Push to `main` to deploy.
+
 ## Before deployment
 
 Replace every occurrence of:
